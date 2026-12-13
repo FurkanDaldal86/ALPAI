@@ -24,7 +24,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract ALPAI project
-        run: unzip ALPAI-Android-Projesi.zip
+        run: unzip ALPAI-Android-Projesi.zip -d ALPAI
 
       - name: Build APK
         working-directory: ALPAI
